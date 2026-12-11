@@ -1,21 +1,21 @@
 # NA2 Evolution on New Nintendo 3DS
 
-The PS2 code is statically recompiled for ARM11. A software GS renderer draws the Free Battle prototype while the PICA200 backend is being investigated. The target build is [NA2 Evolution](https://na2evolution.com/) R27 TESTE17 for Naruto Shippuden: Narutimate Accel 2.
+[NA2 Evolution on Gogo’s Ports](https://gogo-fogo.github.io/gogos-ports/?port=naruto)
+
+The ARM11 build runs the [NA2 Evolution](https://na2evolution.com/) R27 TESTE17 boot sequence, mode and fighter selection, and the opening of a Free Battle. Both Portuguese and English builds reached the fight in Azahar. The Portuguese run matched the PC reference at every sampled checkpoint for the round timer and both fighters’ health.
+
+This port statically recompiles the PS2 code for ARM11. A software GS renderer draws the fight and gives me a reference for the PICA200 renderer work. The target is the NA2 Evolution mod for Naruto Shippuden: Narutimate Accel 2.
 
 | Free Battle | Game Modes |
 | --- | --- |
 | ![Two Narutos in Free Battle with a five-hit combo and both fighters' HUDs](screenshots/free-battle.jpg) | ![English R27 Game Modes menu with Free Battle visible](screenshots/game-modes.jpg) |
 
-*Azahar captures in New 3DS mode.*
+*English R27 screenshots captured in Azahar in New 3DS mode.*
 
-## Tested
+## From the fight opening to a full round
 
-Both Portuguese and English R27 builds reached Free Battle in headless Azahar. In the Portuguese reference run, the timer and both fighters' health matched the PC run at every sampled battle checkpoint. The screenshots are from the English run.
+The next milestone is a complete Free Battle round on the XL. The current renderer is too slow for real-time play, so the next performance work is moving the fight rendering to PICA200 and measuring frame pacing on the console.
 
-## Next
+Use **Watch → All Activity** to get development updates. Public builds are pending.
 
-Complete a round on the ARM11 build and measure it on the XL. The current software renderer is a correctness baseline and is too slow for real-time play.
-
-## Follow development
-
-Use **Watch → All Activity** for project notifications. The port is in development. Public builds are pending.
+[Georgi Tsvetanski’s portfolio](https://www.tsvetanski.com/)
