@@ -1,21 +1,17 @@
-# NA2 Evolution on New Nintendo 3DS
+# NA2 Evolution on New 3DS
 
 [NA2 Evolution on Gogo’s Ports](https://gogo-fogo.github.io/gogos-ports/?port=naruto)
 
-The ARM11 build runs the [NA2 Evolution](https://na2evolution.com/) R27 TESTE17 boot sequence, mode and fighter selection, and the opening of a Free Battle. Both Portuguese and English builds reached the fight in Azahar. The Portuguese run matched the PC reference at every sampled checkpoint for the round timer and both fighters’ health.
+I’m porting R27 TESTE17 of [I - B’s NA2 Evolution mod](https://na2evolution.com/) for Naruto Shippuden: Narutimate Accel 2. The recompiled PS2 code boots on ARM11 in Azahar, goes through fighter selection and gets into Free Battle. The screenshots show the English build.
 
-This port statically recompiles the PS2 code for ARM11. A software GS renderer draws the fight and gives me a reference for the PICA200 renderer work. The target is the NA2 Evolution mod for Naruto Shippuden: Narutimate Accel 2.
-
-| Free Battle | Game Modes |
+| Naruto vs. Naruto | Game Modes |
 | --- | --- |
-| ![Two Narutos in Free Battle with a five-hit combo and both fighters' HUDs](screenshots/free-battle.jpg) | ![English R27 Game Modes menu with Free Battle visible](screenshots/game-modes.jpg) |
+| ![Free Battle with both health bars and a five-hit combo](screenshots/free-battle.jpg) | ![The English R27 menu with Free Battle visible](screenshots/game-modes.jpg) |
 
-*English R27 screenshots captured in Azahar in New 3DS mode.*
+*English R27 screenshots from Azahar.*
 
-## From the fight opening to a full round
+I ran the same fight opening on PC and in Azahar with Portuguese R27. The timer and both health bars agreed at each of the five checkpoints I sampled. The 3DS build still draws through a software GS renderer, which is too slow for real-time play. I’m working on PICA200 rendering so I can get through a full round on the XL.
 
-The next milestone is a complete Free Battle round on the XL. The current renderer is too slow for real-time play, so the next performance work is moving the fight rendering to PICA200 and measuring frame pacing on the console.
+Use **Watch → All Activity** for progress updates. No public build yet.
 
-Use **Watch → All Activity** to get development updates. Public builds are pending.
-
-[Georgi Tsvetanski’s portfolio](https://www.tsvetanski.com/)
+[tsvetanski.com](https://www.tsvetanski.com/)
