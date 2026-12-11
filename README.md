@@ -18,6 +18,14 @@ The port draws PS2 graphics through a software GS renderer, which is too slow fo
 
 *English R27 build.*
 
+## Tools and credits
+
+Built with [devkitARM](https://devkitpro.org/), [libctru](https://github.com/devkitPro/libctru), [citro3d](https://github.com/devkitPro/citro3d), [picasso](https://github.com/devkitPro/picasso) and [tex3ds](https://github.com/devkitPro/tex3ds), packaged with [makerom](https://github.com/3DSGuy/Project_CTR) and [bannertool](https://github.com/carstene1ns/3ds-bannertool), and tested in [Azahar](https://azahar-emu.org/). I use [Ghidra](https://ghidra-sre.org/) for reverse engineering and run [PCSX2](https://pcsx2.net/) alongside Azahar to compare frames. Development uses an AI-assisted pipeline with [Claude Code](https://claude.com/claude-code).
+
+- [NA2 Evolution](https://na2evolution.com/) by I - B: the mod this port runs, R27.
+- [ps2-web-recomp](https://github.com/snuri00/ps2-web-recomp) by snuri00: the PS2 static recompiler that NA2-Recomp, the mod’s PC build, is built on.
+- [Naruto_recomp](https://github.com/bosco270/Naruto_recomp) by bosco270: an earlier recompilation of the PAL game.
+
 Use **Watch → All Activity** on GitHub to get updates.
 
 [NA2 Evolution on Gogo’s Ports](https://gogo-fogo.github.io/gogos-ports/?port=naruto) · [tsvetanski.com](https://www.tsvetanski.com/)
