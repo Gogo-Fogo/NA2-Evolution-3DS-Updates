@@ -10,6 +10,12 @@ I ran the same opening on PC and in Azahar using Portuguese R27. The timer and b
 
 The port draws PS2 graphics through a software GS renderer, which is too slow for real-time play. I’m working on a PICA200 renderer so I can test a full round on the XL.
 
+## Design notes
+
+- **Recompiled, not emulated.** NA2-Recomp translates the PS2’s Emotion Engine code to C ahead of time, and this port compiles that C for the ARM11. The mod’s PC build has 69.5 MB of x64 code, which suggests 60–100 MB of ARM code, so the port needs the New 3DS’s 178 MB memory mode.
+- **Why a PICA200 renderer.** The software GS renderer recreates the PS2’s graphics chip on the CPU. About 70% of NA2-Recomp’s cost on PC is that graphics path. Moving it to the 3DS GPU, with skinning in a PICA200 vertex shader and GS blending mapped onto PICA blend modes, is the main route to playable speed.
+- **An honest target.** 15–20 FPS is the realistic expectation after the renderer work. 30 FPS depends on battle logic fitting in about 1.2 ARM11 cores, which the XL benchmarks will decide.
+
 ## Azahar screenshots
 
 | Naruto vs. Naruto | Game Modes |
